@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: eams
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/eams
+    username: myuser
+    password: secret
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+  show-sql: true
+
+application:
+  security:
+    jwt:
+      secret-key: "kYuJ+3GMYn7Ud+XjuYtFIv34WpREsxa03xysBjFmYVw="
+      expirationMs: 3600000
